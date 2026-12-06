@@ -45,4 +45,4 @@ starlight({
 - 本文の最大幅を 56rem に広げる（Starlight の既定は 45rem）。サイドナビゲーションを閉じたときは 64rem
 - 左のサイドナビゲーションの一番下に「ハンズオン一覧」のボタンを固定で出す（ハンズ音頭版は /、Pages 版は handsondo.dev）。ヘッダーには一覧のリンクを置かない
 - 左のサイドナビゲーションを、題名の左のボタンで開閉できる（画面が広いときだけ）。状態は localStorage（`handsondo-sidebar`）に覚え、描画の前に戻す
-- ヘッダーのテーマの切り替えと、教材の OS／環境の切り替えはアイコンだけにする。押すとブラウザの一覧が名前つきで開く。OS・環境は選んでいるものを絵文字で出す（macos 🍎・windows 🪟・linux 🐧・excel 📗・sheets 📊。ほかの値は元のアイコン）
+- ヘッダーのテーマの切り替えと、教材の OS／環境の切り替えはアイコンだけにする。押すとブラウザの一覧が名前つきで開く。OS・環境は選んでいるもののロゴを出す（Starlight の組み込みアイコン。macos は apple・windows は seti:windows・linux は linux・excel は seti:xls・sheets は seti:csv。ほかの値は元のアイコン）
