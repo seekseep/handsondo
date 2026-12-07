@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { HUB_NAME, OPERATOR_NAME, OPERATOR_URL, TURNSTILE_SITE_KEY } from '@handsondo/shared/config';
 import Mascot from '../components/Mascot.astro';
+import Pillars from '../components/Pillars.astro';
 ---
 <Base title="このサイトについて" description={`AI の時代だからこそ、手を動かして、人と学ぶ。${HUB_NAME}のコンセプトと運営者、ハンズオンの設計のご相談について。`}>
   <article class="prose">
@@ -10,6 +11,7 @@ import Mascot from '../components/Mascot.astro';
     <p>AI を使った開発があたりまえになりました。だからこそ、自分の手を動かして学ぶことに意味があります。仕組みを知識として身につけている人ほど、AI を使った高度な作業を、効率よく、正確に進められるからです。</p>
     <p>学ぶときは、人と一緒に。仲間がいればモチベーションを保てます。自分では見つけられない観点に出会えます。人に教えることで、自分の理解も深まります。</p>
     <p>{HUB_NAME}は、学ぶための資料をみんなで共有して、みんなの技術力を高めるための場所です。</p>
+    <Pillars />
     <h2>教材について</h2>
     <p>各ハンズオンは、準備・章ごとのレクチャー・完成形のサンプルコードでできています。手順どおりに進めれば、最後に動くものができあがります。すべて無料で読めます。</p>
     <h2 id="with-yokoyama">横山と一緒に学びませんか</h2>
