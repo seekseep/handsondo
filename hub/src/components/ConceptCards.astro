@@ -1,0 +1,93 @@
+---
+// サイトのコンセプトの 3 つ（手を動かして学ぶ・人と一緒に学ぶ・資料を共有する）を、
+// 「イラスト・見出し・説明」のカードで並べる。Concept（トップ・カテゴリの最後）と about で使う。
+// イラストはここで描いた SVG。色はブランドのトークン（朱・朱の淡い色・金・紙・線）だけを使うので、ダークモードでもなじむ。
+---
+<ul class="concept-cards">
+  <li>
+    <div class="illust" aria-hidden="true">
+      <svg viewBox="0 0 320 180">
+        <!-- ノートパソコンでコードを書いて、動いた（チェック） -->
+        <rect class="soft" x="78" y="30" width="150" height="96" rx="8" />
+        <rect class="paper" x="88" y="40" width="130" height="76" rx="3" />
+        <rect class="accent" x="98" y="52" width="40" height="7" rx="3.5" />
+        <rect class="line" x="144" y="52" width="56" height="7" rx="3.5" />
+        <rect class="line" x="110" y="66" width="62" height="7" rx="3.5" />
+        <rect class="gold" x="178" y="66" width="26" height="7" rx="3.5" />
+        <rect class="line" x="110" y="80" width="44" height="7" rx="3.5" />
+        <rect class="accent" x="160" y="80" width="30" height="7" rx="3.5" />
+        <rect class="line" x="98" y="94" width="70" height="7" rx="3.5" />
+        <path class="soft" d="M62 126h182l10 14H52z" />
+        <circle class="accent" cx="238" cy="118" r="26" />
+        <path class="check" d="M226 118l8 8 16-17" />
+      </svg>
+    </div>
+    <strong>手を動かして学ぶ</strong>
+    <span class="text">知識を身につけるから、AI を使った高度な作業も効率よく正確にできる</span>
+  </li>
+  <li>
+    <div class="illust" aria-hidden="true">
+      <svg viewBox="0 0 320 180">
+        <!-- ふたりで話しながら学ぶ（ふきだしにひらめき） -->
+        <path class="soft" d="M88 30h56a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10h-30l-12 12v-12h-14a10 10 0 0 1-10-10V40a10 10 0 0 1 10-10z" />
+        <circle class="accent" cx="102" cy="51" r="4" />
+        <circle class="accent" cx="116" cy="51" r="4" />
+        <circle class="accent" cx="130" cy="51" r="4" />
+        <path class="accent" d="M176 22h56a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10h-14v12l-12-12h-30a10 10 0 0 1-10-10V32a10 10 0 0 1 10-10z" />
+        <path class="bulb" d="M204 33a9 9 0 0 0-5 16.5V53h10v-3.5A9 9 0 0 0 204 33z" />
+        <rect class="bulb" x="200" y="55" width="8" height="3" rx="1.5" />
+        <circle class="gold" cx="112" cy="104" r="18" />
+        <path class="accent" d="M80 162a32 32 0 0 1 64 0z" />
+        <circle class="gold" cx="208" cy="104" r="18" />
+        <path class="soft-strong" d="M176 162a32 32 0 0 1 64 0z" />
+      </svg>
+    </div>
+    <strong>人と一緒に学ぶ</strong>
+    <span class="text">続けられる。ひとりでは見つけられない観点に出会える。教えることで学べる</span>
+  </li>
+  <li>
+    <div class="illust" aria-hidden="true">
+      <svg viewBox="0 0 320 180">
+        <!-- 1 つの資料を、みんなに届ける -->
+        <path class="dash" d="M160 90L74 46M160 90L74 134M160 90L246 46M160 90L246 134" />
+        <path class="paper edge" d="M134 40h40l18 18v72a6 6 0 0 1-6 6h-52a6 6 0 0 1-6-6V46a6 6 0 0 1 6-6z" />
+        <path class="soft" d="M174 40v18h18z" />
+        <rect class="accent" x="140" y="64" width="34" height="6" rx="3" />
+        <rect class="line" x="140" y="78" width="40" height="6" rx="3" />
+        <rect class="line" x="140" y="92" width="30" height="6" rx="3" />
+        <rect class="line" x="140" y="106" width="40" height="6" rx="3" />
+        <rect class="gold" x="140" y="120" width="22" height="6" rx="3" />
+        <circle class="accent" cx="66" cy="42" r="16" />
+        <circle class="soft-strong" cx="66" cy="138" r="16" />
+        <circle class="gold" cx="254" cy="42" r="16" />
+        <circle class="accent" cx="254" cy="138" r="16" />
+      </svg>
+    </div>
+    <strong>資料を共有する</strong>
+    <span class="text">学ぶための資料をみんなで共有して、みんなの技術力を高める</span>
+  </li>
+</ul>
+
+<style>
+  .concept-cards { list-style: none; padding: 0; margin: 0 auto; max-width: 1040px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem 2rem; text-align: center; }
+  li { display: grid; justify-items: center; gap: 0.6rem; align-content: start; margin: 0; }
+  .illust { width: 100%; aspect-ratio: 16 / 9; display: grid; place-items: center; background: color-mix(in srgb, var(--fg) 4%, var(--card)); border-radius: var(--hd-radius-card); margin-bottom: 0.9rem; overflow: hidden; }
+  .illust svg { width: 88%; height: 88%; }
+  strong { font-size: 1.15rem; line-height: 1.5; }
+  .text { color: var(--muted); font-size: 0.95rem; line-height: 1.8; max-width: 22em; }
+
+  .accent { fill: var(--accent); }
+  .soft { fill: var(--accent-soft); }
+  .soft-strong { fill: color-mix(in srgb, var(--accent) 45%, var(--accent-soft)); }
+  .gold { fill: var(--hd-kin); }
+  .paper { fill: var(--card); }
+  .line { fill: var(--line); }
+  .edge { stroke: var(--line); stroke-width: 2; }
+  .bulb { fill: var(--on-accent); }
+  .check { fill: none; stroke: var(--on-accent); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+  .dash { fill: none; stroke: var(--accent); stroke-width: 3; stroke-dasharray: 2 8; stroke-linecap: round; }
+
+  @media (max-width: 760px) {
+    .concept-cards { grid-template-columns: 1fr; gap: 2.5rem; max-width: 420px; }
+  }
+</style>
