@@ -1,5 +1,6 @@
 ---
 // ヘッダー右側。元のアイコン（GitHub）の前に、ハンズ音頭へのリンクを足す。
+//   ハンズ音頭版では GitHub のリポジトリへのリンクは出さない（横山さん 2026-12-14）。Pages 版だけ元のアイコンを出す。
 //   ハンズ音頭版: 「マイページ」
 //   Pages 版    : 「ハンズ音頭で記録する」
 //   一覧へは左上の扇で戻れるので、「ハンズオン一覧」のリンクは置かない（横山さん 2026-12-05）
@@ -19,7 +20,7 @@ const samePage = config.onHub ? `${config.hubSite}${Astro.url.pathname}` : `${co
     </a>
   </>
 )}
-<Default />
+{!hub && <Default />}
 <style>
   .hub-link { font-size: var(--sl-text-sm); color: var(--sl-color-gray-2); text-decoration: none; white-space: nowrap; }
   .hub-link:hover { color: var(--sl-color-white); }
