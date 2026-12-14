@@ -44,12 +44,15 @@ export default function handsondo(options = {}) {
         const restricted = handson && !onHub ? restrictedInfo(handson) : null;
 
         updateConfig({
+          // ハンズ音頭版では GitHub のリポジトリへのリンク（ヘッダーのアイコン・各ページの「編集」）を出さない（横山さん 2026-12-14）
+          ...(mode === 'hub' ? { social: [] } : {}),
           components: {
             ...config.components,
             SiteTitle: '@handsondo/starlight/components/SiteTitle.astro',
             SocialIcons: '@handsondo/starlight/components/SocialIcons.astro',
             Sidebar: '@handsondo/starlight/components/Sidebar.astro',
             Banner: '@handsondo/starlight/components/Banner.astro',
+            ...(mode === 'hub' ? { EditLink: '@handsondo/starlight/components/NoEditLink.astro' } : {}),
           },
           // 本文の幅・サイドナビゲーションの開閉・ヘッダーの切り替えをアイコンだけに（styles.css）
           customCss: [...(config.customCss ?? []), '@handsondo/starlight/styles.css'],
